@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://javapaws.github.io/local-events-calendar/data/events.schema.json",
+  "title": "Casa Cruz Local Events data file",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["events"],
+  "properties": {
+    "generated": {
+      "type": "string",
+      "comment": "Optional ISO date this file was last assembled, YYYY-MM-DD."
+    },
+    "sample_data": {
+      "type": "boolean",
+      "description": "True when this file still contains placeholder sample events that must be removed before launch."
+    },
+    "events": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/event" }
+    }
+  },
+  "$defs": {
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "start",
+        "end",
+        "town",
+        "venue",
+        "category",
+        "major",
+        "source_url",
+        "recurrence",
+        "origin",
+        "date_added"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Stable unique id for this occurrence."
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "start": {
+          "type": "string",
+          "description": "Start date (YYYY-MM-DD) or date-time (ISO 8601, preferably with an offset)."
+        },
+        "end": {
+          "type": "string",
+          "description": "End date (YYYY-MM-DD) or date-time (ISO 8601, preferably with an offset)."
+        },
+        "town": {
+          "type": "string",
+          "enum": [
+            "Apopka",
+            "Mount Dora",
+            "Altamonte Springs",
+            "Sanford",
+            "Orlando"
+          ]
+        },
+        "venue": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["name", "address"],
+          "properties": {
+            "name": { "type": "string", "minLength": 1 },
+            "address": { "type": "string", "minLength": 1 }
+          }
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "craft fair",
+            "antiques",
+            "festival",
+            "market",
+            "climbing",
+            "other"
+          ]
+        },
+        "major": {
+          "type": "boolean",
+          "description": "When true, the event also appears in the year-ahead highlights."
+        },
+        "source_url": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Link to the original listing. Required."
+        },
+        "recurrence": {
+          "type": "string",
+          "enum": ["one-time", "weekly", "monthly", "annual"]
+        },
+        "recurrence_note": {
+          "type": ["string", "null"],
+          "description": "Human-readable cadence, for example 'every first Saturday'. Each occurrence is still its own entry."
+        },
+        "notes": {
+          "type": ["string", "null"],
+          "description": "Optional planning tip shown on the event card."
+        },
+        "origin": {
+          "type": "string",
+          "enum": ["sweep", "manual"]
+        },
+        "date_added": {
+          "type": "string",
+          "description": "Date this entry was added, YYYY-MM-DD."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+name: Event sweep (placeholder)
+
+# Disabled scaffolding only. This workflow does not scrape sources or
+# publish events. Muse runs the every-other-week sweep and writes
+# directly to the events file once the repo is live.
+#
+# To turn the placeholder on later, keep workflow_dispatch and
+# uncomment the biweekly schedule below.
+
+on:
+  workflow_dispatch:
+  # schedule:
+  #   # Approximate every-other-week cadence: 1st and 15th of the month
+  #   # at 14:00 UTC (9:00 AM Eastern, or 10:00 AM Eastern during DST).
+  #   - cron: "0 14 1,15 * *"
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+      - name: Placeholder (no sweep yet)
+        run: |
+          echo "The automated sweep is not enabled yet."
+          echo "Muse will check agreed sources every other week and publish new or changed events directly, with no approval step."
+          echo "See scripts/sweep/README.md."

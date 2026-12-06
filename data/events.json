@@ -1,0 +1,215 @@
+{
+  "generated": "2026-12-06",
+  "sample_data": true,
+  "events": [
+    {
+      "id": "sample-apopka-craft-fair-2026-12-19",
+      "title": "[SAMPLE] Placeholder craft fair",
+      "start": "2026-12-19T10:00:00-05:00",
+      "end": "2026-12-19T16:00:00-05:00",
+      "town": "Apopka",
+      "venue": {
+        "name": "Sample venue",
+        "address": "Sample address, Apopka, FL"
+      },
+      "category": "craft fair",
+      "major": false,
+      "source_url": "https://www.apopka.gov/",
+      "recurrence": "one-time",
+      "recurrence_note": null,
+      "notes": "PLACEHOLDER SAMPLE DATA — delete this entry before launch. Not a real event.",
+      "origin": "manual",
+      "date_added": "2026-12-06"
+    },
+    {
+      "id": "sample-apopka-monthly-market-2027-01-02",
+      "title": "[SAMPLE] Placeholder monthly market",
+      "start": "2027-01-02T09:00:00-05:00",
+      "end": "2027-01-02T13:00:00-05:00",
+      "town": "Apopka",
+      "venue": {
+        "name": "Sample venue",
+        "address": "Sample address, Apopka, FL"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.apopka.gov/",
+      "recurrence": "monthly",
+      "recurrence_note": "every first Saturday",
+      "notes": "PLACEHOLDER SAMPLE DATA — delete this entry before launch. Not a real event. Listed as its own occurrence of a repeating market.",
+      "origin": "manual",
+      "date_added": "2026-12-06"
+    },
+    {
+      "id": "sample-renningers-antiques-2027-01-16",
+      "title": "[SAMPLE] Placeholder antiques listing",
+      "start": "2027-01-16T09:00:00-05:00",
+      "end": "2027-01-17T16:00:00-05:00",
+      "town": "Mount Dora",
+      "venue": {
+        "name": "Renninger's",
+        "address": "20651 US-441, Mount Dora, FL 32757"
+      },
+      "category": "antiques",
+      "major": true,
+      "source_url": "https://renningers.net/mt-dora/",
+      "recurrence": "one-time",
+      "recurrence_note": null,
+      "notes": "PLACEHOLDER SAMPLE DATA — delete this entry before launch. Not a real event. Example planning tip: book Casa Cruz early if you are visiting that weekend.",
+      "origin": "manual",
+      "date_added": "2026-12-06"
+    },
+    {
+      "id": "sample-high-point-climbing-2027-01-24",
+      "title": "[SAMPLE] Placeholder climbing event",
+      "start": "2027-01-24T09:00:00-05:00",
+      "end": "2027-01-24T17:00:00-05:00",
+      "town": "Orlando",
+      "venue": {
+        "name": "High Point Climbing",
+        "address": "1978 Stanhome Way, Orlando, FL 32804"
+      },
+      "category": "climbing",
+      "major": false,
+      "source_url": "https://www.highpointclimbing.com/locations/orlando",
+      "recurrence": "one-time",
+      "recurrence_note": null,
+      "notes": "PLACEHOLDER SAMPLE DATA — delete this entry before launch. Not a real event.",
+      "origin": "manual",
+      "date_added": "2026-12-06"
+    },
+    {
+      "id": "sample-apopka-monthly-market-2027-02-06",
+      "title": "[SAMPLE] Placeholder monthly market",
+      "start": "2027-02-06T09:00:00-05:00",
+      "end": "2027-02-06T13:00:00-05:00",
+      "town": "Apopka",
+      "venue": {
+        "name": "Sample venue",
+        "address": "Sample address, Apopka, FL"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.apopka.gov/",
+      "recurrence": "monthly",
+      "recurrence_note": "every first Saturday",
+      "notes": "PLACEHOLDER SAMPLE DATA — delete this entry before launch. Not a real event. Listed as its own occurrence of a repeating market.",
+      "origin": "manual",
+      "date_added": "2026-12-06"
+    },
+    {
+      "id": "sample-downtown-mount-dora-2027-02-14",
+      "title": "[SAMPLE] Placeholder downtown event",
+      "start": "2027-02-14",
+      "end": "2027-02-14",
+      "town": "Mount Dora",
+      "venue": {
+        "name": "Downtown Mount Dora",
+        "address": "Downtown Mount Dora, Mount Dora, FL"
+      },
+      "category": "festival",
+      "major": false,
+      "source_url": "https://www.mountdora.com/",
+      "recurrence": "one-time",
+      "recurrence_note": null,
+      "notes": "PLACEHOLDER SAMPLE DATA — delete this entry before launch. Not a real event. Example planning tip: book Casa Cruz early if you are visiting that weekend.",
+      "origin": "manual",
+      "date_added": "2026-12-06"
+    },
+    {
+      "id": "sample-altamonte-market-2027-02-27",
+      "title": "[SAMPLE] Placeholder market",
+      "start": "2027-02-27T09:00:00-05:00",
+      "end": "2027-02-27T14:00:00-05:00",
+      "town": "Altamonte Springs",
+      "venue": {
+        "name": "Sample venue",
+        "address": "Sample address, Altamonte Springs, FL"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.altamonte.org/",
+      "recurrence": "one-time",
+      "recurrence_note": null,
+      "notes": "PLACEHOLDER SAMPLE DATA — delete this entry before launch. Not a real event.",
+      "origin": "manual",
+      "date_added": "2026-12-06"
+    },
+    {
+      "id": "sample-sanford-festival-2027-03-05",
+      "title": "[SAMPLE] Placeholder festival",
+      "start": "2027-03-05T11:00:00-05:00",
+      "end": "2027-03-05T20:00:00-05:00",
+      "town": "Sanford",
+      "venue": {
+        "name": "Sample venue",
+        "address": "Sample address, Sanford, FL"
+      },
+      "category": "festival",
+      "major": false,
+      "source_url": "https://www.sanfordfl.gov/",
+      "recurrence": "one-time",
+      "recurrence_note": null,
+      "notes": "PLACEHOLDER SAMPLE DATA — delete this entry before launch. Not a real event.",
+      "origin": "manual",
+      "date_added": "2026-12-06"
+    },
+    {
+      "id": "sample-apopka-monthly-market-2027-03-06",
+      "title": "[SAMPLE] Placeholder monthly market",
+      "start": "2027-03-06T09:00:00-05:00",
+      "end": "2027-03-06T13:00:00-05:00",
+      "town": "Apopka",
+      "venue": {
+        "name": "Sample venue",
+        "address": "Sample address, Apopka, FL"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.apopka.gov/",
+      "recurrence": "monthly",
+      "recurrence_note": "every first Saturday",
+      "notes": "PLACEHOLDER SAMPLE DATA — delete this entry before launch. Not a real event. Listed as its own occurrence of a repeating market.",
+      "origin": "manual",
+      "date_added": "2026-12-06"
+    },
+    {
+      "id": "sample-mount-dora-major-festival-2027-10-16",
+      "title": "[SAMPLE] Placeholder major festival",
+      "start": "2027-10-16",
+      "end": "2027-10-17",
+      "town": "Mount Dora",
+      "venue": {
+        "name": "Sample venue",
+        "address": "Sample address, Mount Dora, FL"
+      },
+      "category": "festival",
+      "major": true,
+      "source_url": "https://www.mountdora.com/",
+      "recurrence": "one-time",
+      "recurrence_note": null,
+      "notes": "PLACEHOLDER SAMPLE DATA — delete this entry before launch. Not a real event. Example planning tip: book Casa Cruz early if you are visiting that weekend.",
+      "origin": "manual",
+      "date_added": "2026-12-06"
+    },
+    {
+      "id": "sample-apopka-major-craft-fair-2027-11-13",
+      "title": "[SAMPLE] Placeholder major craft fair",
+      "start": "2027-11-13T10:00:00-05:00",
+      "end": "2027-11-13T16:00:00-05:00",
+      "town": "Apopka",
+      "venue": {
+        "name": "Sample venue",
+        "address": "Sample address, Apopka, FL"
+      },
+      "category": "craft fair",
+      "major": true,
+      "source_url": "https://www.apopka.gov/",
+      "recurrence": "one-time",
+      "recurrence_note": null,
+      "notes": "PLACEHOLDER SAMPLE DATA — delete this entry before launch. Not a real event.",
+      "origin": "manual",
+      "date_added": "2026-12-06"
+    }
+  ]
+}
