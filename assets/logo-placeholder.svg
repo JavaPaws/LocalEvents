@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="logoTitle logoDesc">
-  <title id="logoTitle">Casa Cruz placeholder logo</title>
-  <desc id="logoDesc">A sitting orange cat on a cream badge. Swap this for the real Casa Cruz logo.</desc>
+  <title id="logoTitle">Casa Kruse placeholder logo</title>
+  <desc id="logoDesc">A sitting orange cat on a cream badge. Swap this for the real Casa Kruse logo.</desc>
   <circle cx="100" cy="100" r="96" fill="#FFF6EA" stroke="#E07A3D" stroke-width="6"/>
   <!-- tail -->
   <path d="M128 142 C172 152 168 92 148 82" fill="none" stroke="#C45C28" stroke-width="16" stroke-linecap="round"/>

@@ -1,8 +1,8 @@
-# Casa Cruz Local Events
+# Casa Kruse Local Events
 
-A free, public calendar of craft fairs, antiques markets, festivals, climbing competitions, and similar happenings around Apopka and nearby towns. It is meant for family and friends planning a visit — for example, knowing when to book at Casa Cruz because a busy weekend is coming.
+A free, public calendar of craft fairs, antiques markets, festivals, climbing competitions, and similar happenings around Apopka and nearby towns. It is meant for family and friends planning a visit — for example, knowing when to book at Casa Kruse because a busy weekend is coming.
 
-The house brand is **Casa Cruz**. The header uses a placeholder logo of an orange cat; please send the real Casa Cruz logo (the humorous orange-cat mark) so it can replace `assets/logo.png`.
+The house brand is **Casa Kruse**. The header uses a placeholder logo of an orange cat; please send the real Casa Kruse logo (the humorous orange-cat mark) so it can replace `assets/logo.png`.
 
 Tagline: *Curated by the house cat.*
 
@@ -29,7 +29,7 @@ js/calendar.js             # shared date/filter helpers (browser + Node)
 js/app.js                  # page behavior
 data/events.json           # the events list (source of truth)
 data/events.schema.json    # JSON Schema for that file
-assets/logo.png            # header logo (replace with the real Casa Cruz mark)
+assets/logo.png            # header logo (replace with the real Casa Kruse mark)
 assets/logo-placeholder.svg
 SOURCES.md                 # living list of sources to watch
 scripts/validate.js        # checks events.json against the schema
@@ -62,7 +62,7 @@ Each object in `data/events.json` has:
 | `date_added` | Date the entry was added, `YYYY-MM-DD` |
 | `id` | Stable unique id for this occurrence |
 
-The file currently includes clearly marked **placeholder sample events** (titles start with `[SAMPLE]`). They exist only to test layout, filters, and the year-ahead sidebar. Delete them before launch and replace them with real listings.
+As of December 19, 2026, the placeholder sample events have been removed and the file holds real upcoming events gathered in a one-time sweep. Each repeating event (for example a weekly market) is listed once per occurrence, with a `recurrence_note` such as "every Saturday".
 
 Validate the data file:
 
@@ -104,4 +104,4 @@ https://javapaws.github.io/local-events-calendar/
 
 ## Logo
 
-`assets/logo.png` is a placeholder (an orange cat on a cream badge, sourced from `assets/logo-placeholder.svg`). Send the real Casa Cruz logo image and it can be dropped in as `assets/logo.png` without changing the HTML, as long as the file is roughly square.
+`assets/logo.png` is a placeholder (an orange cat on a cream badge, sourced from `assets/logo-placeholder.svg`). Send the real Casa Kruse logo image and it can be dropped in as `assets/logo.png` without changing the HTML, as long as the file is roughly square.

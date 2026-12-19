@@ -1,12 +1,12 @@
 /**
- * Shared calendar helpers for the Casa Cruz Local Events page.
+ * Shared calendar helpers for the Casa Kruse Local Events page.
  * Works in the browser and in Node (for scripts/preview-check.js).
  */
 (function (root, factory) {
   if (typeof module === "object" && module.exports) {
     module.exports = factory();
   } else {
-    root.CasaCruzCalendar = factory();
+    root.CasaKruseCalendar = factory();
   }
 })(typeof window !== "undefined" ? window : globalThis, function () {
   "use strict";

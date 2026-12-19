@@ -21,7 +21,7 @@ Then pick one of these ways to give access:
 
 Do **not** paste the token into the chat. Muse will send a secure form for it.
 
-Please also send the real **Casa Cruz** logo image (the humorous orange-cat mark) so Muse can replace the placeholder at `assets/logo.png`.
+Please also send the real **Casa Kruse** logo image (the humorous orange-cat mark) so Muse can replace the placeholder at `assets/logo.png`.
 
 ## 3. What happens next
 

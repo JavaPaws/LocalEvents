@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  var C = window.CasaCruzCalendar;
+  var C = window.CasaKruseCalendar;
   var DATA_URL = "data/events.json";
 
   function townFromQuery() {

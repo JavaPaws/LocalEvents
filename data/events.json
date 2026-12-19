@@ -1,215 +1,1355 @@
 {
-  "generated": "2026-12-06",
-  "sample_data": true,
+  "generated": "2026-12-19",
+  "sample_data": false,
   "events": [
     {
-      "id": "sample-apopka-craft-fair-2026-12-19",
-      "title": "[SAMPLE] Placeholder craft fair",
-      "start": "2026-12-19T10:00:00-05:00",
-      "end": "2026-12-19T16:00:00-05:00",
-      "town": "Apopka",
+      "id": "altamonte-holiday-lights-2026-12-19",
+      "title": "Holiday Lights at Cranes Roost Park",
+      "start": "2026-12-19T17:30:00-05:00",
+      "end": "2027-01-03T23:00:00-05:00",
+      "town": "Altamonte Springs",
       "venue": {
-        "name": "Sample venue",
-        "address": "Sample address, Apopka, FL"
+        "name": "Cranes Roost Park",
+        "address": "274 Cranes Roost Blvd., Altamonte Springs, FL 32701"
       },
-      "category": "craft fair",
+      "category": "festival",
       "major": false,
-      "source_url": "https://www.apopka.gov/",
+      "source_url": "https://www.altamonte.org/calendar.aspx?EID=12357",
       "recurrence": "one-time",
       "recurrence_note": null,
-      "notes": "PLACEHOLDER SAMPLE DATA — delete this entry before launch. Not a real event.",
-      "origin": "manual",
-      "date_added": "2026-12-06"
+      "notes": "Holiday light displays and a 60-foot Christmas tree, every evening from dusk. Nightly hours vary (about 5:30 PM to 11 PM or midnight).",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
     },
     {
-      "id": "sample-apopka-monthly-market-2027-01-02",
-      "title": "[SAMPLE] Placeholder monthly market",
-      "start": "2027-01-02T09:00:00-05:00",
-      "end": "2027-01-02T13:00:00-05:00",
-      "town": "Apopka",
+      "id": "sanford-art-walk-2026-12-19",
+      "title": "Sanford Art Walk",
+      "start": "2026-12-19T18:00:00-05:00",
+      "end": "2026-12-19T21:00:00-05:00",
+      "town": "Sanford",
       "venue": {
-        "name": "Sample venue",
-        "address": "Sample address, Apopka, FL"
+        "name": "Historic Sanford Welcome Center",
+        "address": "230 East First Street, Sanford, FL 32771"
+      },
+      "category": "other",
+      "major": false,
+      "source_url": "https://www.historicdowntownsanford.com/events/sanford-art-walk/",
+      "recurrence": "monthly",
+      "recurrence_note": "third Saturday of each month, 6-9 PM",
+      "notes": "Juried art show with live music, plus a walking tour of downtown art venues.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "sanford-artisan-market-pet-stroll-2026-12-19",
+      "title": "Sanford Artisan Market & Pet Stroll",
+      "start": "2026-12-19T13:00:00-05:00",
+      "end": "2026-12-19T18:00:00-05:00",
+      "town": "Sanford",
+      "venue": {
+        "name": "Henry's Depot",
+        "address": "212 W 1st St, Sanford, FL 32771"
       },
       "category": "market",
       "major": false,
-      "source_url": "https://www.apopka.gov/",
+      "source_url": "https://www.sanfordonefl.com/events/sanford-artisan-market-and-pet-stroll-2026-12-19",
       "recurrence": "monthly",
-      "recurrence_note": "every first Saturday",
-      "notes": "PLACEHOLDER SAMPLE DATA — delete this entry before launch. Not a real event. Listed as its own occurrence of a repeating market.",
-      "origin": "manual",
-      "date_added": "2026-12-06"
+      "recurrence_note": "1st and 3rd Saturdays, 1-6 PM",
+      "notes": "Local artisans, crafters and pet-related vendors.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
     },
     {
-      "id": "sample-renningers-antiques-2027-01-16",
-      "title": "[SAMPLE] Placeholder antiques listing",
-      "start": "2027-01-16T09:00:00-05:00",
-      "end": "2027-01-17T16:00:00-05:00",
+      "id": "sanford-main-street-sweet-stroll-2026-12-19",
+      "title": "Sanford Main Street Sweet Stroll (2nd Annual)",
+      "start": "2026-12-19T11:00:00-05:00",
+      "end": "2026-12-19T19:00:00-05:00",
+      "town": "Sanford",
+      "venue": {
+        "name": "Linda Kuhn Welcome Center (start)",
+        "address": "230 E 1st St, Sanford, FL 32771"
+      },
+      "category": "other",
+      "major": false,
+      "source_url": "https://sanfordmainstreet.com/downtown-event/sanford-main-street-sweet-stroll/",
+      "recurrence": "one-time",
+      "recurrence_note": null,
+      "notes": "Self-guided holiday treat tour through about 30 downtown shops. Ticketed.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "sanford-marketplace-magnolia-2026-12-19",
+      "title": "Sanford Marketplace at Magnolia",
+      "start": "2026-12-19T10:00:00-05:00",
+      "end": "2026-12-19T15:00:00-05:00",
+      "town": "Sanford",
+      "venue": {
+        "name": "Magnolia Square",
+        "address": "Magnolia Square, 150 E 1st St, Sanford, FL 32771"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.projectsanford.org/sanford-marketplace",
+      "recurrence": "weekly",
+      "recurrence_note": "every Saturday, 10 AM - 3 PM (October-May winter hours)",
+      "notes": "Farmers and artisan market in historic downtown Sanford.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "mount-dora-village-market-2026-12-20",
+      "title": "Mount Dora Village Market",
+      "start": "2026-12-20T09:00:00-05:00",
+      "end": "2026-12-20T14:00:00-05:00",
       "town": "Mount Dora",
       "venue": {
-        "name": "Renninger's",
+        "name": "Sunset Park",
+        "address": "Sunset Park, 230 W 4th Ave, Mount Dora, FL 32757"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://business.mountdora.com/list/member/mount-dora-village-market-1717",
+      "recurrence": "weekly",
+      "recurrence_note": "every Sunday, 9 AM - 2 PM",
+      "notes": "Outdoor farmers market: produce, seafood, plants, crafts.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "sanford-marketplace-magnolia-2026-12-26",
+      "title": "Sanford Marketplace at Magnolia",
+      "start": "2026-12-26T10:00:00-05:00",
+      "end": "2026-12-26T15:00:00-05:00",
+      "town": "Sanford",
+      "venue": {
+        "name": "Magnolia Square",
+        "address": "Magnolia Square, 150 E 1st St, Sanford, FL 32771"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.projectsanford.org/sanford-marketplace",
+      "recurrence": "weekly",
+      "recurrence_note": "every Saturday, 10 AM - 3 PM (October-May winter hours)",
+      "notes": "Farmers and artisan market in historic downtown Sanford.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "mount-dora-village-market-2026-12-27",
+      "title": "Mount Dora Village Market",
+      "start": "2026-12-27T09:00:00-05:00",
+      "end": "2026-12-27T14:00:00-05:00",
+      "town": "Mount Dora",
+      "venue": {
+        "name": "Sunset Park",
+        "address": "Sunset Park, 230 W 4th Ave, Mount Dora, FL 32757"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://business.mountdora.com/list/member/mount-dora-village-market-1717",
+      "recurrence": "weekly",
+      "recurrence_note": "every Sunday, 9 AM - 2 PM",
+      "notes": "Outdoor farmers market: produce, seafood, plants, crafts.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "mount-dora-new-years-eve-celebration-2026-12-31",
+      "title": "Mount Dora New Year's Eve Celebration",
+      "start": "2026-12-31T21:00:00-05:00",
+      "end": "2027-01-01T00:00:00-05:00",
+      "town": "Mount Dora",
+      "venue": {
+        "name": "Sunset Park",
+        "address": "Sunset Park, downtown Mount Dora, FL 32757"
+      },
+      "category": "festival",
+      "major": true,
+      "source_url": "https://www.mountdora.com/annual-festivals/",
+      "recurrence": "one-time",
+      "recurrence_note": null,
+      "notes": "Live music, food and fireworks over Lake Dora at midnight. Free; presented by the City of Mount Dora and Pisces Rising.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "sanford-artisan-market-pet-stroll-2027-01-02",
+      "title": "Sanford Artisan Market & Pet Stroll",
+      "start": "2027-01-02T13:00:00-05:00",
+      "end": "2027-01-02T18:00:00-05:00",
+      "town": "Sanford",
+      "venue": {
+        "name": "Henry's Depot",
+        "address": "212 W 1st St, Sanford, FL 32771"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.sanfordonefl.com/events/sanford-artisan-market-and-pet-stroll-2027-01-02",
+      "recurrence": "monthly",
+      "recurrence_note": "1st and 3rd Saturdays, 1-6 PM",
+      "notes": "Local artisans, crafters and pet-related vendors.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "sanford-marketplace-magnolia-2027-01-02",
+      "title": "Sanford Marketplace at Magnolia",
+      "start": "2027-01-02T10:00:00-05:00",
+      "end": "2027-01-02T15:00:00-05:00",
+      "town": "Sanford",
+      "venue": {
+        "name": "Magnolia Square",
+        "address": "Magnolia Square, 150 E 1st St, Sanford, FL 32771"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.projectsanford.org/sanford-marketplace",
+      "recurrence": "weekly",
+      "recurrence_note": "every Saturday, 10 AM - 3 PM (October-May winter hours)",
+      "notes": "Farmers and artisan market in historic downtown Sanford.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "sanford-vitality-reset-2027-01-02",
+      "title": "Vitality Reset 2027: Downtown Sanford Wellness Festival",
+      "start": "2027-01-02T11:00:00-05:00",
+      "end": "2027-01-02T17:00:00-05:00",
+      "town": "Sanford",
+      "venue": {
+        "name": "Downtown Sanford",
+        "address": "307 E 2nd St, Sanford, FL 32771"
+      },
+      "category": "festival",
+      "major": false,
+      "source_url": "https://sanfordmainstreet.com/downtown-event/vitality-reset-2027-downtown-sanford-wellness-festival/",
+      "recurrence": "one-time",
+      "recurrence_note": null,
+      "notes": "Free festival with wellness vendors, food and free outdoor fitness classes.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "mount-dora-village-market-2027-01-03",
+      "title": "Mount Dora Village Market",
+      "start": "2027-01-03T09:00:00-05:00",
+      "end": "2027-01-03T14:00:00-05:00",
+      "town": "Mount Dora",
+      "venue": {
+        "name": "Sunset Park",
+        "address": "Sunset Park, 230 W 4th Ave, Mount Dora, FL 32757"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://business.mountdora.com/list/member/mount-dora-village-market-1717",
+      "recurrence": "weekly",
+      "recurrence_note": "every Sunday, 9 AM - 2 PM",
+      "notes": "Outdoor farmers market: produce, seafood, plants, crafts.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "apopka-market-on-fifth-2027-01-08",
+      "title": "Market on Fifth",
+      "start": "2027-01-08T18:00:00-05:00",
+      "end": "2027-01-08T21:00:00-05:00",
+      "town": "Apopka",
+      "venue": {
+        "name": "Market on Fifth (downtown Apopka)",
+        "address": "40 E 5th St, Apopka, FL 32703"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.eventeny.com/events/marketonfifth-10379/?series=13370",
+      "recurrence": "weekly",
+      "recurrence_note": "every Friday, 6-9 PM (winter season January 8 - March 26, 2027)",
+      "notes": "Friday night farmers and artisan market with food trucks and live music. Pet- and family-friendly.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "mount-dora-highwaymen-art-show-2027-01-09",
+      "title": "Mount Dora Highwaymen Art Show, Sale & Benefit",
+      "start": "2027-01-09T11:00:00-05:00",
+      "end": "2027-01-10T17:00:00-05:00",
+      "town": "Mount Dora",
+      "venue": {
+        "name": "Donnelly Park Pavilion",
+        "address": "Donnelly Park Pavilion (5th Ave and Donnelly St), Mount Dora, FL 32757"
+      },
+      "category": "other",
+      "major": false,
+      "source_url": "https://www.mountdora.com/annual-festivals/",
+      "recurrence": "one-time",
+      "recurrence_note": null,
+      "notes": "Florida Highwaymen art show. Free admission. Listed hours 11 AM - 5 PM.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "sanford-marketplace-magnolia-2027-01-09",
+      "title": "Sanford Marketplace at Magnolia",
+      "start": "2027-01-09T10:00:00-05:00",
+      "end": "2027-01-09T15:00:00-05:00",
+      "town": "Sanford",
+      "venue": {
+        "name": "Magnolia Square",
+        "address": "Magnolia Square, 150 E 1st St, Sanford, FL 32771"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.projectsanford.org/sanford-marketplace",
+      "recurrence": "weekly",
+      "recurrence_note": "every Saturday, 10 AM - 3 PM (October-May winter hours)",
+      "notes": "Farmers and artisan market in historic downtown Sanford.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "mount-dora-village-market-2027-01-10",
+      "title": "Mount Dora Village Market",
+      "start": "2027-01-10T09:00:00-05:00",
+      "end": "2027-01-10T14:00:00-05:00",
+      "town": "Mount Dora",
+      "venue": {
+        "name": "Sunset Park",
+        "address": "Sunset Park, 230 W 4th Ave, Mount Dora, FL 32757"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://business.mountdora.com/list/member/mount-dora-village-market-1717",
+      "recurrence": "weekly",
+      "recurrence_note": "every Sunday, 9 AM - 2 PM",
+      "notes": "Outdoor farmers market: produce, seafood, plants, crafts.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "apopka-market-on-fifth-2027-01-15",
+      "title": "Market on Fifth",
+      "start": "2027-01-15T18:00:00-05:00",
+      "end": "2027-01-15T21:00:00-05:00",
+      "town": "Apopka",
+      "venue": {
+        "name": "Market on Fifth (downtown Apopka)",
+        "address": "40 E 5th St, Apopka, FL 32703"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.eventeny.com/events/marketonfifth-10379/?series=13370",
+      "recurrence": "weekly",
+      "recurrence_note": "every Friday, 6-9 PM (winter season January 8 - March 26, 2027)",
+      "notes": "Friday night farmers and artisan market with food trucks and live music. Pet- and family-friendly.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "renningers-antiques-extravaganza-2027-01-15",
+      "title": "Renninger's Antiques & Collectors Extravaganza",
+      "start": "2027-01-15T08:00:00-05:00",
+      "end": "2027-01-17T17:00:00-05:00",
+      "town": "Mount Dora",
+      "venue": {
+        "name": "Renninger's Mt. Dora",
         "address": "20651 US-441, Mount Dora, FL 32757"
       },
       "category": "antiques",
       "major": true,
-      "source_url": "https://renningers.net/mt-dora/",
+      "source_url": "https://renningers.net/events/antiques-collectors-extravaganza-10-722-948-207-670-184-347-477-849/",
       "recurrence": "one-time",
       "recurrence_note": null,
-      "notes": "PLACEHOLDER SAMPLE DATA — delete this entry before launch. Not a real event. Example planning tip: book Casa Cruz early if you are visiting that weekend.",
-      "origin": "manual",
-      "date_added": "2026-12-06"
+      "notes": "Three days, Friday-Sunday, 8 AM - 5 PM daily, 800+ vendors. Admission Friday $10, Saturday $6, Sunday $4; free parking.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
     },
     {
-      "id": "sample-high-point-climbing-2027-01-24",
-      "title": "[SAMPLE] Placeholder climbing event",
-      "start": "2027-01-24T09:00:00-05:00",
-      "end": "2027-01-24T17:00:00-05:00",
-      "town": "Orlando",
-      "venue": {
-        "name": "High Point Climbing",
-        "address": "1978 Stanhome Way, Orlando, FL 32804"
-      },
-      "category": "climbing",
-      "major": false,
-      "source_url": "https://www.highpointclimbing.com/locations/orlando",
-      "recurrence": "one-time",
-      "recurrence_note": null,
-      "notes": "PLACEHOLDER SAMPLE DATA — delete this entry before launch. Not a real event.",
-      "origin": "manual",
-      "date_added": "2026-12-06"
-    },
-    {
-      "id": "sample-apopka-monthly-market-2027-02-06",
-      "title": "[SAMPLE] Placeholder monthly market",
-      "start": "2027-02-06T09:00:00-05:00",
-      "end": "2027-02-06T13:00:00-05:00",
+      "id": "apopka-saturday-sounds-spazmatics-2027-01-16",
+      "title": "Saturday Sounds Concert Series: The Spazmatics",
+      "start": "2027-01-16T17:00:00-05:00",
+      "end": "2027-01-16T19:00:00-05:00",
       "town": "Apopka",
       "venue": {
-        "name": "Sample venue",
-        "address": "Sample address, Apopka, FL"
+        "name": "Apopka Amphitheater",
+        "address": "3710 Jason Dwelley Parkway, Apopka, FL 32712"
+      },
+      "category": "other",
+      "major": false,
+      "source_url": "https://www.apopka.gov/calendar.aspx?EID=2464",
+      "recurrence": "one-time",
+      "recurrence_note": null,
+      "notes": "Free outdoor concert.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "sanford-art-walk-2027-01-16",
+      "title": "Sanford Art Walk",
+      "start": "2027-01-16T18:00:00-05:00",
+      "end": "2027-01-16T21:00:00-05:00",
+      "town": "Sanford",
+      "venue": {
+        "name": "Historic Sanford Welcome Center",
+        "address": "230 East First Street, Sanford, FL 32771"
+      },
+      "category": "other",
+      "major": false,
+      "source_url": "https://www.historicdowntownsanford.com/events/sanford-art-walk/",
+      "recurrence": "monthly",
+      "recurrence_note": "third Saturday of each month, 6-9 PM",
+      "notes": "Juried art show with live music, plus a walking tour of downtown art venues.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "sanford-artisan-market-pet-stroll-2027-01-16",
+      "title": "Sanford Artisan Market & Pet Stroll",
+      "start": "2027-01-16T13:00:00-05:00",
+      "end": "2027-01-16T18:00:00-05:00",
+      "town": "Sanford",
+      "venue": {
+        "name": "Henry's Depot",
+        "address": "212 W 1st St, Sanford, FL 32771"
       },
       "category": "market",
       "major": false,
-      "source_url": "https://www.apopka.gov/",
+      "source_url": "https://www.sanfordonefl.com/events/sanford-artisan-market-and-pet-stroll-2027-01-16",
       "recurrence": "monthly",
-      "recurrence_note": "every first Saturday",
-      "notes": "PLACEHOLDER SAMPLE DATA — delete this entry before launch. Not a real event. Listed as its own occurrence of a repeating market.",
-      "origin": "manual",
-      "date_added": "2026-12-06"
+      "recurrence_note": "1st and 3rd Saturdays, 1-6 PM",
+      "notes": "Local artisans, crafters and pet-related vendors.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
     },
     {
-      "id": "sample-downtown-mount-dora-2027-02-14",
-      "title": "[SAMPLE] Placeholder downtown event",
-      "start": "2027-02-14",
+      "id": "sanford-marketplace-magnolia-2027-01-16",
+      "title": "Sanford Marketplace at Magnolia",
+      "start": "2027-01-16T10:00:00-05:00",
+      "end": "2027-01-16T15:00:00-05:00",
+      "town": "Sanford",
+      "venue": {
+        "name": "Magnolia Square",
+        "address": "Magnolia Square, 150 E 1st St, Sanford, FL 32771"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.projectsanford.org/sanford-marketplace",
+      "recurrence": "weekly",
+      "recurrence_note": "every Saturday, 10 AM - 3 PM (October-May winter hours)",
+      "notes": "Farmers and artisan market in historic downtown Sanford.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "mount-dora-village-market-2027-01-17",
+      "title": "Mount Dora Village Market",
+      "start": "2027-01-17T09:00:00-05:00",
+      "end": "2027-01-17T14:00:00-05:00",
+      "town": "Mount Dora",
+      "venue": {
+        "name": "Sunset Park",
+        "address": "Sunset Park, 230 W 4th Ave, Mount Dora, FL 32757"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://business.mountdora.com/list/member/mount-dora-village-market-1717",
+      "recurrence": "weekly",
+      "recurrence_note": "every Sunday, 9 AM - 2 PM",
+      "notes": "Outdoor farmers market: produce, seafood, plants, crafts.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "apopka-market-on-fifth-2027-01-22",
+      "title": "Market on Fifth",
+      "start": "2027-01-22T18:00:00-05:00",
+      "end": "2027-01-22T21:00:00-05:00",
+      "town": "Apopka",
+      "venue": {
+        "name": "Market on Fifth (downtown Apopka)",
+        "address": "40 E 5th St, Apopka, FL 32703"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.eventeny.com/events/marketonfifth-10379/?series=13370",
+      "recurrence": "weekly",
+      "recurrence_note": "every Friday, 6-9 PM (winter season January 8 - March 26, 2027)",
+      "notes": "Friday night farmers and artisan market with food trucks and live music. Pet- and family-friendly.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "mount-dora-central-florida-film-festival-2027-01-22",
+      "title": "Central Florida Film Festival",
+      "start": "2027-01-22",
+      "end": "2027-01-24",
+      "town": "Mount Dora",
+      "venue": {
+        "name": "Epic Theatre",
+        "address": "2300 Spring Harbor Blvd., Mount Dora, FL 32757"
+      },
+      "category": "festival",
+      "major": false,
+      "source_url": "https://www.mountdora.com/annual-festivals/",
+      "recurrence": "one-time",
+      "recurrence_note": null,
+      "notes": "Three-day film festival; show times vary.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "sanford-marketplace-magnolia-2027-01-23",
+      "title": "Sanford Marketplace at Magnolia",
+      "start": "2027-01-23T10:00:00-05:00",
+      "end": "2027-01-23T15:00:00-05:00",
+      "town": "Sanford",
+      "venue": {
+        "name": "Magnolia Square",
+        "address": "Magnolia Square, 150 E 1st St, Sanford, FL 32771"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.projectsanford.org/sanford-marketplace",
+      "recurrence": "weekly",
+      "recurrence_note": "every Saturday, 10 AM - 3 PM (October-May winter hours)",
+      "notes": "Farmers and artisan market in historic downtown Sanford.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "mount-dora-village-market-2027-01-24",
+      "title": "Mount Dora Village Market",
+      "start": "2027-01-24T09:00:00-05:00",
+      "end": "2027-01-24T14:00:00-05:00",
+      "town": "Mount Dora",
+      "venue": {
+        "name": "Sunset Park",
+        "address": "Sunset Park, 230 W 4th Ave, Mount Dora, FL 32757"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://business.mountdora.com/list/member/mount-dora-village-market-1717",
+      "recurrence": "weekly",
+      "recurrence_note": "every Sunday, 9 AM - 2 PM",
+      "notes": "Outdoor farmers market: produce, seafood, plants, crafts.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "mount-dora-florida-storytelling-festival-2027-01-28",
+      "title": "Florida Storytelling Festival",
+      "start": "2027-01-28",
+      "end": "2027-01-31",
+      "town": "Mount Dora",
+      "venue": {
+        "name": "Lakeside Inn",
+        "address": "100 N. Alexander Street, Mount Dora, FL 32757"
+      },
+      "category": "festival",
+      "major": false,
+      "source_url": "https://flstory.com/festival/",
+      "recurrence": "one-time",
+      "recurrence_note": null,
+      "notes": "Workshops, concerts and story swaps. In 2027 some concerts move indoors to the Mount Dora Music Hall. The Mount Dora chamber's annual-festivals page lists Jan 21-24 instead; dates here follow the festival's own site.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "apopka-market-on-fifth-2027-01-29",
+      "title": "Market on Fifth",
+      "start": "2027-01-29T18:00:00-05:00",
+      "end": "2027-01-29T21:00:00-05:00",
+      "town": "Apopka",
+      "venue": {
+        "name": "Market on Fifth (downtown Apopka)",
+        "address": "40 E 5th St, Apopka, FL 32703"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.eventeny.com/events/marketonfifth-10379/?series=13370",
+      "recurrence": "weekly",
+      "recurrence_note": "every Friday, 6-9 PM (winter season January 8 - March 26, 2027)",
+      "notes": "Friday night farmers and artisan market with food trucks and live music. Pet- and family-friendly.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "sanford-marketplace-magnolia-2027-01-30",
+      "title": "Sanford Marketplace at Magnolia",
+      "start": "2027-01-30T10:00:00-05:00",
+      "end": "2027-01-30T15:00:00-05:00",
+      "town": "Sanford",
+      "venue": {
+        "name": "Magnolia Square",
+        "address": "Magnolia Square, 150 E 1st St, Sanford, FL 32771"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.projectsanford.org/sanford-marketplace",
+      "recurrence": "weekly",
+      "recurrence_note": "every Saturday, 10 AM - 3 PM (October-May winter hours)",
+      "notes": "Farmers and artisan market in historic downtown Sanford.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "mount-dora-village-market-2027-01-31",
+      "title": "Mount Dora Village Market",
+      "start": "2027-01-31T09:00:00-05:00",
+      "end": "2027-01-31T14:00:00-05:00",
+      "town": "Mount Dora",
+      "venue": {
+        "name": "Sunset Park",
+        "address": "Sunset Park, 230 W 4th Ave, Mount Dora, FL 32757"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://business.mountdora.com/list/member/mount-dora-village-market-1717",
+      "recurrence": "weekly",
+      "recurrence_note": "every Sunday, 9 AM - 2 PM",
+      "notes": "Outdoor farmers market: produce, seafood, plants, crafts.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "apopka-market-on-fifth-2027-02-05",
+      "title": "Market on Fifth",
+      "start": "2027-02-05T18:00:00-05:00",
+      "end": "2027-02-05T21:00:00-05:00",
+      "town": "Apopka",
+      "venue": {
+        "name": "Market on Fifth (downtown Apopka)",
+        "address": "40 E 5th St, Apopka, FL 32703"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.eventeny.com/events/marketonfifth-10379/?series=13370",
+      "recurrence": "weekly",
+      "recurrence_note": "every Friday, 6-9 PM (winter season January 8 - March 26, 2027)",
+      "notes": "Friday night farmers and artisan market with food trucks and live music. Pet- and family-friendly.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "apopka-cody-jinks-2027-02-06",
+      "title": "Deuterman Presents: Cody Jinks",
+      "start": "2027-02-06T18:00:00-05:00",
+      "end": "2027-02-06T22:00:00-05:00",
+      "town": "Apopka",
+      "venue": {
+        "name": "Apopka Amphitheater",
+        "address": "3710 Jason Dwelley Parkway, Apopka, FL 32712"
+      },
+      "category": "other",
+      "major": false,
+      "source_url": "https://www.apopka.gov/calendar.aspx?EID=2583",
+      "recurrence": "one-time",
+      "recurrence_note": null,
+      "notes": "Ticketed concert; gates open at 6 PM. Rain or shine, no refunds.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "mount-dora-arts-festival-2027-02-06",
+      "title": "52nd Annual Mount Dora Arts Festival",
+      "start": "2027-02-06T09:00:00-05:00",
+      "end": "2027-02-07T16:00:00-05:00",
+      "town": "Mount Dora",
+      "venue": {
+        "name": "Downtown Mount Dora",
+        "address": "Downtown Mount Dora, FL 32757"
+      },
+      "category": "craft fair",
+      "major": true,
+      "source_url": "https://mountdoraart.com/mount-dora-arts-festival/",
+      "recurrence": "one-time",
+      "recurrence_note": null,
+      "notes": "About 300 fine-art vendors along downtown streets. Saturday 9 AM - 5 PM, Sunday 9 AM - 4 PM. Expect heavy visitor traffic and busy roads downtown.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "sanford-artisan-market-pet-stroll-2027-02-06",
+      "title": "Sanford Artisan Market & Pet Stroll",
+      "start": "2027-02-06T13:00:00-05:00",
+      "end": "2027-02-06T18:00:00-05:00",
+      "town": "Sanford",
+      "venue": {
+        "name": "Henry's Depot",
+        "address": "212 W 1st St, Sanford, FL 32771"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.sanfordonefl.com/events/sanford-artisan-market-and-pet-stroll-2027-02-06",
+      "recurrence": "monthly",
+      "recurrence_note": "1st and 3rd Saturdays, 1-6 PM",
+      "notes": "Local artisans, crafters and pet-related vendors.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "sanford-marketplace-magnolia-2027-02-06",
+      "title": "Sanford Marketplace at Magnolia",
+      "start": "2027-02-06T10:00:00-05:00",
+      "end": "2027-02-06T15:00:00-05:00",
+      "town": "Sanford",
+      "venue": {
+        "name": "Magnolia Square",
+        "address": "Magnolia Square, 150 E 1st St, Sanford, FL 32771"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.projectsanford.org/sanford-marketplace",
+      "recurrence": "weekly",
+      "recurrence_note": "every Saturday, 10 AM - 3 PM (October-May winter hours)",
+      "notes": "Farmers and artisan market in historic downtown Sanford.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "mount-dora-village-market-2027-02-07",
+      "title": "Mount Dora Village Market",
+      "start": "2027-02-07T09:00:00-05:00",
+      "end": "2027-02-07T14:00:00-05:00",
+      "town": "Mount Dora",
+      "venue": {
+        "name": "Sunset Park",
+        "address": "Sunset Park, 230 W 4th Ave, Mount Dora, FL 32757"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://business.mountdora.com/list/member/mount-dora-village-market-1717",
+      "recurrence": "weekly",
+      "recurrence_note": "every Sunday, 9 AM - 2 PM",
+      "notes": "Outdoor farmers market: produce, seafood, plants, crafts.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "apopka-market-on-fifth-2027-02-12",
+      "title": "Market on Fifth",
+      "start": "2027-02-12T18:00:00-05:00",
+      "end": "2027-02-12T21:00:00-05:00",
+      "town": "Apopka",
+      "venue": {
+        "name": "Market on Fifth (downtown Apopka)",
+        "address": "40 E 5th St, Apopka, FL 32703"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.eventeny.com/events/marketonfifth-10379/?series=13370",
+      "recurrence": "weekly",
+      "recurrence_note": "every Friday, 6-9 PM (winter season January 8 - March 26, 2027)",
+      "notes": "Friday night farmers and artisan market with food trucks and live music. Pet- and family-friendly.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "mount-dora-jane-austen-festival-2027-02-12",
+      "title": "Jane Austen Festival",
+      "start": "2027-02-12",
       "end": "2027-02-14",
       "town": "Mount Dora",
       "venue": {
         "name": "Downtown Mount Dora",
-        "address": "Downtown Mount Dora, Mount Dora, FL"
+        "address": "Downtown Mount Dora, FL 32757"
       },
       "category": "festival",
       "major": false,
-      "source_url": "https://www.mountdora.com/",
+      "source_url": "http://www.janeaustenfest.com/",
       "recurrence": "one-time",
       "recurrence_note": null,
-      "notes": "PLACEHOLDER SAMPLE DATA — delete this entry before launch. Not a real event. Example planning tip: book Casa Cruz early if you are visiting that weekend.",
-      "origin": "manual",
-      "date_added": "2026-12-06"
+      "notes": "Regency Era workshops, marketplace, dancing, teas and boat trip.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
     },
     {
-      "id": "sample-altamonte-market-2027-02-27",
-      "title": "[SAMPLE] Placeholder market",
-      "start": "2027-02-27T09:00:00-05:00",
-      "end": "2027-02-27T14:00:00-05:00",
-      "town": "Altamonte Springs",
-      "venue": {
-        "name": "Sample venue",
-        "address": "Sample address, Altamonte Springs, FL"
-      },
-      "category": "market",
-      "major": false,
-      "source_url": "https://www.altamonte.org/",
-      "recurrence": "one-time",
-      "recurrence_note": null,
-      "notes": "PLACEHOLDER SAMPLE DATA — delete this entry before launch. Not a real event.",
-      "origin": "manual",
-      "date_added": "2026-12-06"
-    },
-    {
-      "id": "sample-sanford-festival-2027-03-05",
-      "title": "[SAMPLE] Placeholder festival",
-      "start": "2027-03-05T11:00:00-05:00",
-      "end": "2027-03-05T20:00:00-05:00",
-      "town": "Sanford",
-      "venue": {
-        "name": "Sample venue",
-        "address": "Sample address, Sanford, FL"
-      },
-      "category": "festival",
-      "major": false,
-      "source_url": "https://www.sanfordfl.gov/",
-      "recurrence": "one-time",
-      "recurrence_note": null,
-      "notes": "PLACEHOLDER SAMPLE DATA — delete this entry before launch. Not a real event.",
-      "origin": "manual",
-      "date_added": "2026-12-06"
-    },
-    {
-      "id": "sample-apopka-monthly-market-2027-03-06",
-      "title": "[SAMPLE] Placeholder monthly market",
-      "start": "2027-03-06T09:00:00-05:00",
-      "end": "2027-03-06T13:00:00-05:00",
+      "id": "apopka-saturday-sounds-santana-beyond-2027-02-13",
+      "title": "Saturday Sounds Concert Series: Santana & Beyond featuring Rico Monaco",
+      "start": "2027-02-13T17:00:00-05:00",
+      "end": "2027-02-13T19:00:00-05:00",
       "town": "Apopka",
       "venue": {
-        "name": "Sample venue",
-        "address": "Sample address, Apopka, FL"
+        "name": "Apopka Amphitheater",
+        "address": "3710 Jason Dwelley Parkway, Apopka, FL 32712"
+      },
+      "category": "other",
+      "major": false,
+      "source_url": "https://www.apopka.gov/calendar.aspx?EID=2465",
+      "recurrence": "one-time",
+      "recurrence_note": null,
+      "notes": "Free outdoor concert.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "sanford-love-is-in-the-air-2027-02-13",
+      "title": "8th Annual Love is in the Air",
+      "start": "2027-02-13T10:00:00-05:00",
+      "end": "2027-02-13T15:00:00-05:00",
+      "town": "Sanford",
+      "venue": {
+        "name": "Sanford Civic Center",
+        "address": "Sanford Civic Center, 401 E. Seminole Blvd., Sanford, FL 32771"
       },
       "category": "market",
       "major": false,
-      "source_url": "https://www.apopka.gov/",
-      "recurrence": "monthly",
-      "recurrence_note": "every first Saturday",
-      "notes": "PLACEHOLDER SAMPLE DATA — delete this entry before launch. Not a real event. Listed as its own occurrence of a repeating market.",
-      "origin": "manual",
-      "date_added": "2026-12-06"
+      "source_url": "https://www.sanfordonefl.com/events/8th-annual-love-is-in-the-air-2027-02-13",
+      "recurrence": "one-time",
+      "recurrence_note": null,
+      "notes": "Valentine's shopping event with indoor and outdoor vendors and food trucks. Free admission. The Civic Center had flooding in December 2026, so confirm before going.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
     },
     {
-      "id": "sample-mount-dora-major-festival-2027-10-16",
-      "title": "[SAMPLE] Placeholder major festival",
-      "start": "2027-10-16",
-      "end": "2027-10-17",
+      "id": "sanford-marketplace-magnolia-2027-02-13",
+      "title": "Sanford Marketplace at Magnolia",
+      "start": "2027-02-13T10:00:00-05:00",
+      "end": "2027-02-13T15:00:00-05:00",
+      "town": "Sanford",
+      "venue": {
+        "name": "Magnolia Square",
+        "address": "Magnolia Square, 150 E 1st St, Sanford, FL 32771"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.projectsanford.org/sanford-marketplace",
+      "recurrence": "weekly",
+      "recurrence_note": "every Saturday, 10 AM - 3 PM (October-May winter hours)",
+      "notes": "Farmers and artisan market in historic downtown Sanford.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "mount-dora-village-market-2027-02-14",
+      "title": "Mount Dora Village Market",
+      "start": "2027-02-14T09:00:00-05:00",
+      "end": "2027-02-14T14:00:00-05:00",
       "town": "Mount Dora",
       "venue": {
-        "name": "Sample venue",
-        "address": "Sample address, Mount Dora, FL"
+        "name": "Sunset Park",
+        "address": "Sunset Park, 230 W 4th Ave, Mount Dora, FL 32757"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://business.mountdora.com/list/member/mount-dora-village-market-1717",
+      "recurrence": "weekly",
+      "recurrence_note": "every Sunday, 9 AM - 2 PM",
+      "notes": "Outdoor farmers market: produce, seafood, plants, crafts.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "apopka-market-on-fifth-2027-02-19",
+      "title": "Market on Fifth",
+      "start": "2027-02-19T18:00:00-05:00",
+      "end": "2027-02-19T21:00:00-05:00",
+      "town": "Apopka",
+      "venue": {
+        "name": "Market on Fifth (downtown Apopka)",
+        "address": "40 E 5th St, Apopka, FL 32703"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.eventeny.com/events/marketonfifth-10379/?series=13370",
+      "recurrence": "weekly",
+      "recurrence_note": "every Friday, 6-9 PM (winter season January 8 - March 26, 2027)",
+      "notes": "Friday night farmers and artisan market with food trucks and live music. Pet- and family-friendly.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "renningers-antiques-extravaganza-2027-02-19",
+      "title": "Renninger's Antiques & Collectors Extravaganza",
+      "start": "2027-02-19T08:00:00-05:00",
+      "end": "2027-02-21T17:00:00-05:00",
+      "town": "Mount Dora",
+      "venue": {
+        "name": "Renninger's Mt. Dora",
+        "address": "20651 US-441, Mount Dora, FL 32757"
+      },
+      "category": "antiques",
+      "major": true,
+      "source_url": "https://renningers.net/events/antiques-collectors-extravaganza-10-722-948-207-670-184-347-477-849-265/",
+      "recurrence": "one-time",
+      "recurrence_note": null,
+      "notes": "Three days, Friday-Sunday, 8 AM - 5 PM daily, 800+ vendors. Admission Friday $10, Saturday $6, Sunday $4; free parking.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "mount-dora-scottish-highland-festival-2027-02-20",
+      "title": "Scottish Highland Festival",
+      "start": "2027-02-20T10:00:00-05:00",
+      "end": "2027-02-21T17:00:00-05:00",
+      "town": "Mount Dora",
+      "venue": {
+        "name": "Donnelly Park / Elizabeth Evans Park",
+        "address": "Donnelly Park and Elizabeth Evans Park, Mount Dora, FL 32757"
       },
       "category": "festival",
       "major": true,
-      "source_url": "https://www.mountdora.com/",
+      "source_url": "http://www.mountdorascot.com/",
       "recurrence": "one-time",
       "recurrence_note": null,
-      "notes": "PLACEHOLDER SAMPLE DATA — delete this entry before launch. Not a real event. Example planning tip: book Casa Cruz early if you are visiting that weekend.",
-      "origin": "manual",
-      "date_added": "2026-12-06"
+      "notes": "Saturday 10 AM - 7 PM, Sunday 10 AM - 5 PM. Street closures downtown start Friday, February 19.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
     },
     {
-      "id": "sample-apopka-major-craft-fair-2027-11-13",
-      "title": "[SAMPLE] Placeholder major craft fair",
-      "start": "2027-11-13T10:00:00-05:00",
-      "end": "2027-11-13T16:00:00-05:00",
+      "id": "sanford-art-walk-2027-02-20",
+      "title": "Sanford Art Walk",
+      "start": "2027-02-20T18:00:00-05:00",
+      "end": "2027-02-20T21:00:00-05:00",
+      "town": "Sanford",
+      "venue": {
+        "name": "Historic Sanford Welcome Center",
+        "address": "230 East First Street, Sanford, FL 32771"
+      },
+      "category": "other",
+      "major": false,
+      "source_url": "https://www.historicdowntownsanford.com/events/sanford-art-walk/",
+      "recurrence": "monthly",
+      "recurrence_note": "third Saturday of each month, 6-9 PM",
+      "notes": "Juried art show with live music, plus a walking tour of downtown art venues.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "sanford-marketplace-magnolia-2027-02-20",
+      "title": "Sanford Marketplace at Magnolia",
+      "start": "2027-02-20T10:00:00-05:00",
+      "end": "2027-02-20T15:00:00-05:00",
+      "town": "Sanford",
+      "venue": {
+        "name": "Magnolia Square",
+        "address": "Magnolia Square, 150 E 1st St, Sanford, FL 32771"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.projectsanford.org/sanford-marketplace",
+      "recurrence": "weekly",
+      "recurrence_note": "every Saturday, 10 AM - 3 PM (October-May winter hours)",
+      "notes": "Farmers and artisan market in historic downtown Sanford.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "mount-dora-village-market-2027-02-21",
+      "title": "Mount Dora Village Market",
+      "start": "2027-02-21T09:00:00-05:00",
+      "end": "2027-02-21T14:00:00-05:00",
+      "town": "Mount Dora",
+      "venue": {
+        "name": "Sunset Park",
+        "address": "Sunset Park, 230 W 4th Ave, Mount Dora, FL 32757"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://business.mountdora.com/list/member/mount-dora-village-market-1717",
+      "recurrence": "weekly",
+      "recurrence_note": "every Sunday, 9 AM - 2 PM",
+      "notes": "Outdoor farmers market: produce, seafood, plants, crafts.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "apopka-market-on-fifth-2027-02-26",
+      "title": "Market on Fifth",
+      "start": "2027-02-26T18:00:00-05:00",
+      "end": "2027-02-26T21:00:00-05:00",
       "town": "Apopka",
       "venue": {
-        "name": "Sample venue",
-        "address": "Sample address, Apopka, FL"
+        "name": "Market on Fifth (downtown Apopka)",
+        "address": "40 E 5th St, Apopka, FL 32703"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.eventeny.com/events/marketonfifth-10379/?series=13370",
+      "recurrence": "weekly",
+      "recurrence_note": "every Friday, 6-9 PM (winter season January 8 - March 26, 2027)",
+      "notes": "Friday night farmers and artisan market with food trucks and live music. Pet- and family-friendly.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "sanford-marketplace-magnolia-2027-02-27",
+      "title": "Sanford Marketplace at Magnolia",
+      "start": "2027-02-27T10:00:00-05:00",
+      "end": "2027-02-27T15:00:00-05:00",
+      "town": "Sanford",
+      "venue": {
+        "name": "Magnolia Square",
+        "address": "Magnolia Square, 150 E 1st St, Sanford, FL 32771"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.projectsanford.org/sanford-marketplace",
+      "recurrence": "weekly",
+      "recurrence_note": "every Saturday, 10 AM - 3 PM (October-May winter hours)",
+      "notes": "Farmers and artisan market in historic downtown Sanford.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "sanford-porchfest-2027-02-27",
+      "title": "Sanford Porchfest Music Festival",
+      "start": "2027-02-27T11:00:00-05:00",
+      "end": "2027-02-27T18:45:00-05:00",
+      "town": "Sanford",
+      "venue": {
+        "name": "Historic Residential District of Downtown Sanford",
+        "address": "Historic residential district, downtown Sanford, FL 32771"
+      },
+      "category": "festival",
+      "major": true,
+      "source_url": "https://www.sanfordporchfest.org/",
+      "recurrence": "one-time",
+      "recurrence_note": null,
+      "notes": "Tenth year; front porches become stages for 80+ live performances. Free. Saturday, February 27, 11:00 AM - 6:45 PM.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "mount-dora-village-market-2027-02-28",
+      "title": "Mount Dora Village Market",
+      "start": "2027-02-28T09:00:00-05:00",
+      "end": "2027-02-28T14:00:00-05:00",
+      "town": "Mount Dora",
+      "venue": {
+        "name": "Sunset Park",
+        "address": "Sunset Park, 230 W 4th Ave, Mount Dora, FL 32757"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://business.mountdora.com/list/member/mount-dora-village-market-1717",
+      "recurrence": "weekly",
+      "recurrence_note": "every Sunday, 9 AM - 2 PM",
+      "notes": "Outdoor farmers market: produce, seafood, plants, crafts.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "apopka-market-on-fifth-2027-03-05",
+      "title": "Market on Fifth",
+      "start": "2027-03-05T18:00:00-05:00",
+      "end": "2027-03-05T21:00:00-05:00",
+      "town": "Apopka",
+      "venue": {
+        "name": "Market on Fifth (downtown Apopka)",
+        "address": "40 E 5th St, Apopka, FL 32703"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.eventeny.com/events/marketonfifth-10379/?series=13370",
+      "recurrence": "weekly",
+      "recurrence_note": "every Friday, 6-9 PM (winter season January 8 - March 26, 2027)",
+      "notes": "Friday night farmers and artisan market with food trucks and live music. Pet- and family-friendly.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "high-point-orlando-usac-region-71-lead-tr-regionals-2027-03-06",
+      "title": "USA Climbing Region 71 Lead/TR Regional Championship",
+      "start": "2027-03-06",
+      "end": "2027-03-06",
+      "town": "Orlando",
+      "venue": {
+        "name": "High Point Climbing and Fitness - Orlando",
+        "address": "1978 Stanhome Way, Orlando, FL 32804"
+      },
+      "category": "climbing",
+      "major": false,
+      "source_url": "https://youthclimbing.com/youth-competition-calendar/",
+      "recurrence": "one-time",
+      "recurrence_note": null,
+      "notes": "Youth regional championship for qualified competitors. The rope area may be busy or partly closed to the public.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "sanford-marketplace-magnolia-2027-03-06",
+      "title": "Sanford Marketplace at Magnolia",
+      "start": "2027-03-06T10:00:00-05:00",
+      "end": "2027-03-06T15:00:00-05:00",
+      "town": "Sanford",
+      "venue": {
+        "name": "Magnolia Square",
+        "address": "Magnolia Square, 150 E 1st St, Sanford, FL 32771"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.projectsanford.org/sanford-marketplace",
+      "recurrence": "weekly",
+      "recurrence_note": "every Saturday, 10 AM - 3 PM (October-May winter hours)",
+      "notes": "Farmers and artisan market in historic downtown Sanford.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "mount-dora-village-market-2027-03-07",
+      "title": "Mount Dora Village Market",
+      "start": "2027-03-07T09:00:00-05:00",
+      "end": "2027-03-07T14:00:00-05:00",
+      "town": "Mount Dora",
+      "venue": {
+        "name": "Sunset Park",
+        "address": "Sunset Park, 230 W 4th Ave, Mount Dora, FL 32757"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://business.mountdora.com/list/member/mount-dora-village-market-1717",
+      "recurrence": "weekly",
+      "recurrence_note": "every Sunday, 9 AM - 2 PM",
+      "notes": "Outdoor farmers market: produce, seafood, plants, crafts.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "apopka-market-on-fifth-2027-03-12",
+      "title": "Market on Fifth",
+      "start": "2027-03-12T18:00:00-05:00",
+      "end": "2027-03-12T21:00:00-05:00",
+      "town": "Apopka",
+      "venue": {
+        "name": "Market on Fifth (downtown Apopka)",
+        "address": "40 E 5th St, Apopka, FL 32703"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.eventeny.com/events/marketonfifth-10379/?series=13370",
+      "recurrence": "weekly",
+      "recurrence_note": "every Friday, 6-9 PM (winter season January 8 - March 26, 2027)",
+      "notes": "Friday night farmers and artisan market with food trucks and live music. Pet- and family-friendly.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "altamonte-uptown-art-expo-2027-03-13",
+      "title": "UpTown Art Expo (14th Annual Celebration of Art)",
+      "start": "2027-03-13T11:00:00-05:00",
+      "end": "2027-03-14T16:00:00-05:00",
+      "town": "Altamonte Springs",
+      "venue": {
+        "name": "Cranes Roost Park",
+        "address": "274 Cranes Roost Blvd., Altamonte Springs, FL 32701"
       },
       "category": "craft fair",
       "major": true,
-      "source_url": "https://www.apopka.gov/",
+      "source_url": "https://www.uptownartexpo.com/",
       "recurrence": "one-time",
       "recurrence_note": null,
-      "notes": "PLACEHOLDER SAMPLE DATA — delete this entry before launch. Not a real event.",
-      "origin": "manual",
-      "date_added": "2026-12-06"
+      "notes": "140+ art and fine craft exhibitors, chalk art and live music. Free admission. Saturday 11 AM - 7 PM, Sunday 10:30 AM - 4 PM.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "sanford-marketplace-magnolia-2027-03-13",
+      "title": "Sanford Marketplace at Magnolia",
+      "start": "2027-03-13T10:00:00-05:00",
+      "end": "2027-03-13T15:00:00-05:00",
+      "town": "Sanford",
+      "venue": {
+        "name": "Magnolia Square",
+        "address": "Magnolia Square, 150 E 1st St, Sanford, FL 32771"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.projectsanford.org/sanford-marketplace",
+      "recurrence": "weekly",
+      "recurrence_note": "every Saturday, 10 AM - 3 PM (October-May winter hours)",
+      "notes": "Farmers and artisan market in historic downtown Sanford.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "mount-dora-village-market-2027-03-14",
+      "title": "Mount Dora Village Market",
+      "start": "2027-03-14T09:00:00-05:00",
+      "end": "2027-03-14T14:00:00-05:00",
+      "town": "Mount Dora",
+      "venue": {
+        "name": "Sunset Park",
+        "address": "Sunset Park, 230 W 4th Ave, Mount Dora, FL 32757"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://business.mountdora.com/list/member/mount-dora-village-market-1717",
+      "recurrence": "weekly",
+      "recurrence_note": "every Sunday, 9 AM - 2 PM",
+      "notes": "Outdoor farmers market: produce, seafood, plants, crafts.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "apopka-market-on-fifth-2027-03-19",
+      "title": "Market on Fifth",
+      "start": "2027-03-19T18:00:00-05:00",
+      "end": "2027-03-19T21:00:00-05:00",
+      "town": "Apopka",
+      "venue": {
+        "name": "Market on Fifth (downtown Apopka)",
+        "address": "40 E 5th St, Apopka, FL 32703"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.eventeny.com/events/marketonfifth-10379/?series=13370",
+      "recurrence": "weekly",
+      "recurrence_note": "every Friday, 6-9 PM (winter season January 8 - March 26, 2027)",
+      "notes": "Friday night farmers and artisan market with food trucks and live music. Pet- and family-friendly.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "altamonte-uptown-vibes-2027-03-20",
+      "title": "Uptown Vibes",
+      "start": "2027-03-20T18:00:00-05:00",
+      "end": "2027-03-20T22:00:00-05:00",
+      "town": "Altamonte Springs",
+      "venue": {
+        "name": "Cranes Roost Park",
+        "address": "Cranes Roost Park, Altamonte Springs, FL 32701"
+      },
+      "category": "festival",
+      "major": false,
+      "source_url": "https://www.altamonte.org/1128/Uptown-Vibes",
+      "recurrence": "one-time",
+      "recurrence_note": null,
+      "notes": "Free evening of live music, food and vendors, 6 - 10 PM.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "apopka-saturday-sounds-simply-the-best-2027-03-20",
+      "title": "Saturday Sounds Concert Series: Simply the Best (Tina Turner tribute)",
+      "start": "2027-03-20T17:00:00-05:00",
+      "end": "2027-03-20T19:00:00-05:00",
+      "town": "Apopka",
+      "venue": {
+        "name": "Apopka Amphitheater",
+        "address": "3710 Jason Dwelley Parkway, Apopka, FL 32712"
+      },
+      "category": "other",
+      "major": false,
+      "source_url": "https://www.apopka.gov/calendar.aspx?EID=2466",
+      "recurrence": "one-time",
+      "recurrence_note": null,
+      "notes": "Free outdoor concert.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "mount-dora-spring-festival-2027-03-20",
+      "title": "Mount Dora Spring Festival of Arts and Crafts",
+      "start": "2027-03-20T09:00:00-05:00",
+      "end": "2027-03-21T17:00:00-05:00",
+      "town": "Mount Dora",
+      "venue": {
+        "name": "Downtown Mount Dora",
+        "address": "230 W. 4th Ave., Mount Dora, FL 32757"
+      },
+      "category": "craft fair",
+      "major": true,
+      "source_url": "https://festivalswithjanet.com/mount-dora-spring-festival/",
+      "recurrence": "one-time",
+      "recurrence_note": null,
+      "notes": "About 250 exhibitors on downtown streets, 9 AM - 5 PM both days. Free admission.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "sanford-art-walk-2027-03-20",
+      "title": "Sanford Art Walk",
+      "start": "2027-03-20T18:00:00-05:00",
+      "end": "2027-03-20T21:00:00-05:00",
+      "town": "Sanford",
+      "venue": {
+        "name": "Historic Sanford Welcome Center",
+        "address": "230 East First Street, Sanford, FL 32771"
+      },
+      "category": "other",
+      "major": false,
+      "source_url": "https://www.historicdowntownsanford.com/events/sanford-art-walk/",
+      "recurrence": "monthly",
+      "recurrence_note": "third Saturday of each month, 6-9 PM",
+      "notes": "Juried art show with live music, plus a walking tour of downtown art venues.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "sanford-marketplace-magnolia-2027-03-20",
+      "title": "Sanford Marketplace at Magnolia",
+      "start": "2027-03-20T10:00:00-05:00",
+      "end": "2027-03-20T15:00:00-05:00",
+      "town": "Sanford",
+      "venue": {
+        "name": "Magnolia Square",
+        "address": "Magnolia Square, 150 E 1st St, Sanford, FL 32771"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.projectsanford.org/sanford-marketplace",
+      "recurrence": "weekly",
+      "recurrence_note": "every Saturday, 10 AM - 3 PM (October-May winter hours)",
+      "notes": "Farmers and artisan market in historic downtown Sanford.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "mount-dora-village-market-2027-03-21",
+      "title": "Mount Dora Village Market",
+      "start": "2027-03-21T09:00:00-05:00",
+      "end": "2027-03-21T14:00:00-05:00",
+      "town": "Mount Dora",
+      "venue": {
+        "name": "Sunset Park",
+        "address": "Sunset Park, 230 W 4th Ave, Mount Dora, FL 32757"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://business.mountdora.com/list/member/mount-dora-village-market-1717",
+      "recurrence": "weekly",
+      "recurrence_note": "every Sunday, 9 AM - 2 PM",
+      "notes": "Outdoor farmers market: produce, seafood, plants, crafts.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "apopka-market-on-fifth-2027-03-26",
+      "title": "Market on Fifth",
+      "start": "2027-03-26T18:00:00-05:00",
+      "end": "2027-03-26T21:00:00-05:00",
+      "town": "Apopka",
+      "venue": {
+        "name": "Market on Fifth (downtown Apopka)",
+        "address": "40 E 5th St, Apopka, FL 32703"
+      },
+      "category": "market",
+      "major": false,
+      "source_url": "https://www.eventeny.com/events/marketonfifth-10379/?series=13370",
+      "recurrence": "weekly",
+      "recurrence_note": "every Friday, 6-9 PM (winter season January 8 - March 26, 2027)",
+      "notes": "Friday night farmers and artisan market with food trucks and live music. Pet- and family-friendly.",
+      "origin": "sweep",
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "apopka-breakfast-with-bunny-2027-03-27",
+      "title": "Breakfast with Bunny 2027",
+      "start": "2027-03-27T09:00:00-05:00",
+      "end": "2027-03-27T11:00:00-05:00",
+      "town": "Apopka",
+      "venue": {
+        "name": "Camp Wewa",
+        "address": "221 S. Binion Road, Apopka, FL 32703"
+      },
+      "category": "other",
+      "major": false,
+      "source_url": "https://www.apopka.gov/calendar.aspx?EID=2424",
+      "recurrence": "one-time",
+      "recurrence_note": null,
+      "notes": null,
+      "origin": "sweep",
+      "date_added": "2026-12-19"
     }
   ]
 }

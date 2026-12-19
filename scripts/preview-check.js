@@ -1,7 +1,11 @@
 #!/usr/bin/env node
 /**
  * Sanity-check calendar filtering against data/events.json
- * as of a fixed "today" (default: 2026-12-06 America/New_York).
+ * as of a "today" date (default: today in America/New_York).
+ *
+ * Checks are data-driven: they verify the rolling 3-month window, the
+ * year-ahead major list, town filters, sample-data removal, and that the
+ * file contains real events. Pass a date as the first argument to pin "today".
  */
 "use strict";
 
@@ -12,7 +16,7 @@ var C = require(path.join(__dirname, "..", "js", "calendar.js"));
 var data = JSON.parse(
   fs.readFileSync(path.join(__dirname, "..", "data", "events.json"), "utf8")
 );
-var today = process.argv[2] || "2026-12-06";
+var today = process.argv[2] || C.todayInZone(new Date(), C.TIME_ZONE);
 var events = data.events;
 var failures = [];
 
@@ -22,12 +26,12 @@ function assert(cond, message) {
 
 var rolling = C.rollingEvents(events, today, "all");
 var major = C.yearAheadMajor(events, today, "all");
-var rollingIds = rolling.map(function (e) { return e.id; });
-var majorIds = major.map(function (e) { return e.id; });
+var rollingEnd = C.addMonths(today, 3);
+var yearEnd = C.addMonths(today, 12);
 
 console.log("Today:", today);
-console.log("Three-month window through:", C.addMonths(today, 3));
-console.log("Year-ahead window through:", C.addMonths(today, 12));
+console.log("Three-month window through:", rollingEnd);
+console.log("Year-ahead window through:", yearEnd);
 console.log("Rolling events (" + rolling.length + "):");
 rolling.forEach(function (e) {
   console.log("  - " + e.start.slice(0, 10) + "  " + e.town + "  " + e.title);
@@ -37,48 +41,55 @@ major.forEach(function (e) {
   console.log("  - " + e.start.slice(0, 10) + "  " + e.town + "  " + e.title);
 });
 
+// Window arithmetic
 assert(C.addMonths("2026-12-06", 3) === "2027-03-06", "3-month window end should be 2027-03-06");
 assert(C.addMonths("2026-12-06", 12) === "2027-12-06", "12-month window end should be 2027-12-06");
 
-var expectedRolling = [
-  "sample-apopka-craft-fair-2026-12-19",
-  "sample-apopka-monthly-market-2027-01-02",
-  "sample-renningers-antiques-2027-01-16",
-  "sample-high-point-climbing-2027-01-24",
-  "sample-apopka-monthly-market-2027-02-06",
-  "sample-downtown-mount-dora-2027-02-14",
-  "sample-altamonte-market-2027-02-27",
-  "sample-sanford-festival-2027-03-05",
-  "sample-apopka-monthly-market-2027-03-06"
-];
-assert(rolling.length === expectedRolling.length, "Expected " + expectedRolling.length + " rolling events, got " + rolling.length);
-expectedRolling.forEach(function (id) {
-  assert(rollingIds.indexOf(id) !== -1, "Missing rolling event " + id);
+// No placeholder sample data remains
+assert(!data.sample_data, "sample_data flag should be false");
+assert(!C.hasSampleData(data), "events file should not contain sample data");
+events.forEach(function (e) {
+  assert(String(e.title).indexOf("[SAMPLE]") === -1, "Sample title remains: " + e.id);
+  assert(!/^sample-/.test(e.id), "Sample id remains: " + e.id);
 });
 
-assert(rollingIds.indexOf("sample-mount-dora-major-festival-2027-10-16") === -1, "October major festival should not be in the 3-month view");
-assert(rollingIds.indexOf("sample-apopka-major-craft-fair-2027-11-13") === -1, "November major craft fair should not be in the 3-month view");
+// There is real upcoming content
+assert(events.length > 0, "Expected at least one event");
+assert(rolling.length > 0, "Expected at least one event in the 3-month window");
 
-assert(majorIds.indexOf("sample-renningers-antiques-2027-01-16") !== -1, "Renninger's major event should appear in the year-ahead list");
-assert(majorIds.indexOf("sample-mount-dora-major-festival-2027-10-16") !== -1, "October major festival should appear in the year-ahead list");
-assert(majorIds.indexOf("sample-apopka-major-craft-fair-2027-11-13") !== -1, "November major craft fair should appear in the year-ahead list");
-assert(major.length === 3, "Expected 3 major events in the next 12 months, got " + major.length);
+// Rolling window membership and ordering
+rolling.forEach(function (e) {
+  assert(C.inRollingThreeMonths(e, today), "Rolling event outside window: " + e.id);
+});
+for (var i = 1; i < rolling.length; i++) {
+  assert(rolling[i - 1].start.slice(0, 10) <= rolling[i].start.slice(0, 10), "Rolling events out of order at " + rolling[i].id);
+}
+var expectedRollingCount = events.filter(function (e) {
+  return C.inRollingThreeMonths(e, today);
+}).length;
+assert(rolling.length === expectedRollingCount, "Rolling count mismatch");
 
-var climbing = C.rollingEvents(events, today, "Orlando");
-assert(climbing.length === 1, "Orlando filter should show the High Point climbing event");
-assert(climbing[0].category === "climbing", "Orlando event should be category climbing");
+// Year-ahead majors
+major.forEach(function (e) {
+  assert(e.major === true, "Non-major event in year-ahead list: " + e.id);
+  assert(C.inYearAhead(e, today), "Year-ahead event outside 12-month window: " + e.id);
+});
 
-var apopka = C.rollingEvents(events, today, "Apopka");
-assert(apopka.length === 4, "Apopka 3-month filter should show 4 events, got " + apopka.length);
-
+// Town filters: every in-scope town has at least one event, and filters never leak
 C.TOWNS.forEach(function (town) {
   var count = events.filter(function (e) { return e.town === town; }).length;
-  assert(count >= 1, "Expected at least one sample event for " + town);
+  assert(count >= 1, "Expected at least one event for " + town);
+  C.rollingEvents(events, today, town).forEach(function (e) {
+    assert(e.town === town, town + " filter leaked " + e.town);
+  });
+  C.yearAheadMajor(events, today, town).forEach(function (e) {
+    assert(e.town === town, town + " major filter leaked " + e.town);
+  });
 });
 
-// Confirm a town filter does not leak other towns
-C.rollingEvents(events, today, "Sanford").forEach(function (e) {
-  assert(e.town === "Sanford", "Sanford filter leaked " + e.town);
+// Orlando is reserved for climbing coverage
+events.filter(function (e) { return e.town === "Orlando"; }).forEach(function (e) {
+  assert(e.category === "climbing", "Orlando event should be category climbing: " + e.id);
 });
 
 if (failures.length) {
